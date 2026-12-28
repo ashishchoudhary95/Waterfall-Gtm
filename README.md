@@ -1,4 +1,4 @@
-# Sign up for [Graphed.com](https://graphed.com)
+
 
 ## AI Data Analyst for GTM Teams
 
@@ -13,7 +13,7 @@ Get the insights your GTM team needs to grow your business faster. No technical 
 - Data visualization / analytics notebooks
     - Build charts, dashboards, reports and ask your data questions
 
-Get started for free - [Graphed.com](https://graphed.com)
+
 
 ---
 
